@@ -135,7 +135,7 @@ function toggleNews() {
 </div>
 
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Arxiv</div><img src='images/aarr-paper.png' alt="sym" width="80%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Arxiv</div><img src='images/rsi-exam.png' alt="sym" width="80%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 **RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research**
