@@ -134,6 +134,23 @@ function toggleNews() {
 </div>
 </div>
 
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Arxiv</div><img src='images/aarr-paper.png' alt="sym" width="80%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+**RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research**
+
+[Paper](https://arxiv.org/abs/2612.12838) | [Code](https://github.com/aiming-lab/RSI-Exam) | [Website](https://rsi-exam.ai/) | [HuggingFace](https://huggingface.co/datasets/RSI-Exam/RSI-Exam-1.0)
+
+Xinyu Ye, Kaiwen Xiong, Haoqin Tu, Siwei Han, Haonian Ji, ... , **Jiayu Wang**, ... , Yuyin Zhou, Junchi Yan, Hongyi Wang, Linjun Zhang, Zeyu Zheng, Cihang Xie, Huaxiu Yao
+
+- 80 tasks in six research domains contributed by more than 130 domain experts, in which every submitted method is executed again on hidden inputs and every task passes a four-stage review of its quality and its robustness to reward hacking.
+- Evaluate 19 model–harness systems in 1,520 rollouts, analyze their generalization from visible to hidden inputs, their resource use, their failure modes, and their ability to improve a strong starting point.
+
+</div>
+</div>
+
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">Arxiv, #1 Paper of the Day</div><img src='images/benchmark-radar.png' alt="sym" width="80%"></div></div>
 <div class='paper-box-text' markdown="1">
 
@@ -149,7 +166,7 @@ Koutian Wu, Junjie Zhou, Ergan Shang, **Jiayu Wang**, Pengqian Han, Junkai Wang,
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2027 Submitted</div><img src='images/geofaith.png' alt="sym" width="80%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Arxiv</div><img src='images/geofaith.png' alt="sym" width="80%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 **GeoFaith: A Spatio-Temporal Dual View of Faithful Chain-of-Thought**
