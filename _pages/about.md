@@ -119,7 +119,7 @@ function toggleNews() {
 
 <div class="pub-list is-collapsed" id="pub-list" markdown="1">
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027 Submitted</div><img src='images/aarr-paper.png' alt="sym" width="80%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ACL 2027 Submitted</div><img src='images/aarr-paper.png' alt="sym" width="80%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 **Act As a Real Researcher: A Suite of Benchmarks Evaluating Frontier LLMs and Agentic Harnesses in Research Lifecycle**
